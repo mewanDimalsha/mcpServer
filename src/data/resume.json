@@ -1,0 +1,29 @@
+{
+  "personal": {
+    "name": "John Doe",
+    "email": "john@example.com",
+    "summary": "Experienced software engineer with 5+ years in full-stack development"
+  },
+  "experience": [
+    {
+      "role": "Senior Developer",
+      "company": "Tech Corp",
+      "dates": "2022 - Present",
+      "description": "Led a team of 5, developed backend APIs using Node.js"
+    },
+    {
+      "role": "Junior Developer",
+      "company": "Startup Inc",
+      "dates": "2019 - 2022",
+      "description": "Built frontend UIs with React and integrated with REST APIs"
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.S. Computer Science",
+      "institution": "University of Example",
+      "dates": "2015 - 2019"
+    }
+  ],
+  "skills": ["JavaScript", "Node.js", "React", "SQL", "AWS"]
+}
