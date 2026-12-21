@@ -5,7 +5,7 @@
   "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node init && node ./src/server.js",
+    "start": "node ./src/server.js",
     "server:inspect": "npx @modelcontextprotocol/inspector npm start"
   },
   "keywords": [],
